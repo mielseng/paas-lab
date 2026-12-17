@@ -3,8 +3,8 @@ import os
 from flask import Flask, jsonify, render_template
 
 app = Flask(__name__, template_folder=".")
-VERSION = "1.0"
-MESSAGE = "Первая версия приложения."
+VERSION = "1.1"
+MESSAGE = "Приложение обновлено через Git."
 COMMIT = os.getenv("RENDER_GIT_COMMIT", os.getenv("LAB_COMMIT", ""))[:7]
 
 
